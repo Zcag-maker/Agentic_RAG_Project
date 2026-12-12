@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.cache/
+outputs/*
+!outputs/research_report.md
